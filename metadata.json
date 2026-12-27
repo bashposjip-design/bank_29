@@ -1,0 +1,6 @@
+{
+  "name": "Bank Prep 2027",
+  "description": "A calm, distraction-free daily study tracker for a 6-month Bank Exam preparation journey starting January 1, 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
